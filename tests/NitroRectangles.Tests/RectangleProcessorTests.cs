@@ -85,8 +85,8 @@ public class RectangleProcessorTests
         var rectangles = new List<Rectangle>
         {
             new Rectangle { Id = 1, X = 0, Y = 0, Width = 10, Height = 10 },
-            new Rectangle { Id = 2, X = 5, Y = 5, Width = 10, Height = 10 },
-            new Rectangle { Id = 3, X = 7, Y = 7, Width = 10, Height = 10 }
+            new Rectangle { Id = 2, X = 5, Y = 5, Width = 5, Height = 5 },
+            new Rectangle { Id = 3, X = 7, Y = 7, Width = 3, Height = 3 }
         };
 
         var intersections = _sut.GetIntersections(rectangles);
