@@ -1,0 +1,5 @@
+Input:
+	1: Rectangle at (0,0), w=10, h=10.
+	2: Rectangle at (10,0), w=10, h=10.
+
+Intersections

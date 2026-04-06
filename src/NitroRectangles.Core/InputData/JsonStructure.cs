@@ -20,5 +20,5 @@ public class Rect
 public class Root
 {
     [JsonProperty("rects")]
-    public List<Rect> Rects { get; set; }
+    public required List<Rect> Rects { get; set; }
 }

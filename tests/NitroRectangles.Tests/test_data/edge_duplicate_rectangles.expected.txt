@@ -1,0 +1,10 @@
+Input:
+	1: Rectangle at (10,10), w=20, h=20.
+	2: Rectangle at (10,10), w=20, h=20.
+	3: Rectangle at (15,15), w=10, h=10.
+
+Intersections
+	Between rectangle 1 and 2 at (10,10), w=20, h=20.
+	Between rectangle 1 and 3 at (15,15), w=10, h=10.
+	Between rectangle 2 and 3 at (15,15), w=10, h=10.
+	Between rectangle 1, 2 and 3 at (15,15), w=10, h=10.

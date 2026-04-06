@@ -16,8 +16,9 @@ public class JsonLoader
     {
         var root = LoadFromFile(filePath);
 
-        var rectangles = root.Rects.Select(r => new Models.Rectangle
+        var rectangles = root.Rects.Select((r, index) => new Models.Rectangle
         {
+            Id = index + 1,
             X = r.X,
             Y = r.Y,
             Width = r.W,

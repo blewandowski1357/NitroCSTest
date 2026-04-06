@@ -28,8 +28,8 @@ public class RectangleProcessorTests
     {
         var rectangles = new List<Rectangle>
         {
-            new Rectangle { X = 0, Y = 0, Width = 10, Height = 10 },
-            new Rectangle { X = 20, Y = 20, Width = 10, Height = 10 }
+            new Rectangle { Id = 1, X = 0, Y = 0, Width = 10, Height = 10 },
+            new Rectangle { Id = 2, X = 20, Y = 20, Width = 10, Height = 10 }
         };
 
         var intersections = _sut.GetIntersections(rectangles);

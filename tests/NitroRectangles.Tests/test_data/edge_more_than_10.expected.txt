@@ -1,0 +1,22 @@
+Input:
+	1: Rectangle at (0,0), w=10, h=10.
+	2: Rectangle at (5,5), w=10, h=10.
+	3: Rectangle at (10,10), w=10, h=10.
+	4: Rectangle at (15,15), w=10, h=10.
+	5: Rectangle at (20,20), w=10, h=10.
+	6: Rectangle at (25,25), w=10, h=10.
+	7: Rectangle at (30,30), w=10, h=10.
+	8: Rectangle at (35,35), w=10, h=10.
+	9: Rectangle at (40,40), w=10, h=10.
+	10: Rectangle at (45,45), w=10, h=10.
+
+Intersections
+	Between rectangle 1 and 2 at (5,5), w=5, h=5.
+	Between rectangle 2 and 3 at (10,10), w=5, h=5.
+	Between rectangle 3 and 4 at (15,15), w=5, h=5.
+	Between rectangle 4 and 5 at (20,20), w=5, h=5.
+	Between rectangle 5 and 6 at (25,25), w=5, h=5.
+	Between rectangle 6 and 7 at (30,30), w=5, h=5.
+	Between rectangle 7 and 8 at (35,35), w=5, h=5.
+	Between rectangle 8 and 9 at (40,40), w=5, h=5.
+	Between rectangle 9 and 10 at (45,45), w=5, h=5.
